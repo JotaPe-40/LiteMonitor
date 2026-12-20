@@ -1,4 +1,4 @@
-[中文文档](./README.md) | [English](./README.en.md)
+[English](./README.md) | [中文文档](./README.zh-CN.md)
 
 # <img src="./resources/screenshots/logo.png" width="28" style="vertical-align: middle; margin-top: -4px;" /> LiteMonitor
 

@@ -1,94 +1,110 @@
-[English](./README.en.md) | [Português (BR)](./README.pt-BR.md)
+[Português (BR)](./README.pt-BR.md) | [中文文档](./README.zh-CN.md)
 
-# <img src="./resources/screenshots/logo.png"  width="28" style="vertical-align: middle; margin-top: -4px;" /> LiteMonitor
-一款轻量、可定制的开源桌面硬件监控软件 — 实时监测 CPU、GPU、内存、磁盘、网络等系统性能。
+# <img src="./resources/screenshots/logo.png" width="28" style="vertical-align: middle; margin-top: -4px;" /> LiteMonitor
 
-A lightweight and customizable desktop hardware monitoring tool — real-time monitoring of system performance such as CPU, GPU, memory, disk, and network.
+A lightweight, customizable open-source desktop hardware monitor for Windows — track CPU, GPU, memory, disk, network, battery, FPS, and custom plugin metrics in real time.
 
-支持横/竖屏/任务栏/网页显示、主题切换、多语言、透明度显示、三色报警等，界面简洁且高度可配置 。
-> 🟢 **立即下载最新版本：** [📦 GitHub Releases → LiteMonitor 最新版](https://github.com/Diorser/LiteMonitor/releases/latest)    /  [⏬国内镜像网站下载](https://litemonitor.cn/)    
+Supports vertical panel, horizontal bar, Windows taskbar, and web browser display, with theme switching, multilingual UI, transparency, and three-level color alerts in a clean, highly configurable interface.
 
-> 🟢 已支持【内存清理】和【自定义插件】功能，详见：[插件开发指南（无需编程）](./resources/plugins/PLUGIN_DEV_GUIDE.md#🔌-plugin-system)
+> 🟢 **Download Latest Release:** [📦 GitHub Releases → LiteMonitor Latest](https://github.com/Diorser/LiteMonitor/releases/latest) / [⏬ Official Download Mirror](https://litemonitor.cn/)
 
+> 🟢 Now supports **Memory Cleanup** and **Custom Plugins** (no coding required) — see the [Plugin Development Guide](./docs/en-US/PLUGIN_DEV_GUIDE.md).
 
-![LiteMonitor 主界面](./resources/screenshots/overview.png)
+![LiteMonitor Main UI](./resources/screenshots/overview.png)
 
-###  🟢 横条模式 / 任务栏显示模式
-![LiteMonitor 横屏/任务栏显示](./resources/screenshots/overview3.png)
+### 🟢 Horizontal Bar Mode / Taskbar Display
+![LiteMonitor Horizontal / Taskbar Display](./resources/screenshots/overview3.png)
 
+---
 
-# 🖥️ 系统监控功能
+# 🖥️ System Monitoring Features
 
-| 分类 | 监控指标 |
+| Category | Metrics |
 |------|-----------|
-| 💻 **处理器（CPU）**  | 实时监测 CPU 使用率、温度、频率、功耗、风扇、水冷等数据。 |
-| 🎮 **显卡（GPU）**  | 展示 GPU 使用率、核心温度、显存、频率、功耗 风扇，兼容 NVIDIA / AMD / Intel 显卡。 |
-| 💾 **主机（HOST）** | 显示系统内存占用、FPS刷新率、磁盘温度、主板温度、机箱风扇等，清晰了解电脑综合情况。 |
-| 🔋 **电池（Battery）** | 监测电池状态（充电状态、电量、功耗、电流、电压等）。 |
-| 📀 **磁盘（Disk）**   | 监控磁盘读取与写入速度（KB/s、MB/s），帮助分析存储 I/O 活跃情况。支持自动/手动选择磁盘。 |
-| 🌐 **网络（Network）** | 实时显示上传与下载速度（KB/s、MB/s），提供轻量级网络流量监控。支持自动/手动选择网卡。 |
-| 📈 **流量统计（Traffic）** | 统计每日上传与下载流量，帮助分析网络使用习惯。 |
-| 🔌 **插件系统（Plugin）** | 支持监控天气、股票、加密货币、代理延迟、汇率等，支持自定义插件，扩展监控项与功能。 |
-| 🔧 **硬件传感器（Sensors）** | 硬件详情面板可以查看和监控所有系统硬件传感器数据。 |
+| 💻 **Processor (CPU)** | Real-time CPU usage, temperature, clock speed, power draw, voltage, fan, and liquid-cooler pump RPM. |
+| 🎮 **Graphics (GPU)** | Displays GPU usage, core temperature, VRAM usage, clock speed, power draw, and fan speed for NVIDIA / AMD / Intel GPUs. |
+| 🖥️ **Host (HOST)** | Shows system RAM usage, real-time FPS, disk temperature, motherboard temperature, and case fans for a clear system overview. |
+| 🔋 **Battery** | Monitors battery state (charging status, percentage, power draw, current, and voltage). |
+| 📀 **Disk** | Tracks disk read and write throughput (KB/s, MB/s) to analyze storage I/O activity, with automatic or manual drive selection. |
+| 🌐 **Network** | Displays real-time upload and download speeds (KB/s, MB/s) with lightweight traffic monitoring and auto/manual NIC selection. |
+| 📈 **Traffic Statistics** | Records daily, weekly, monthly, quarterly, and yearly upload/download totals to track network usage trends. |
+| 🔌 **Plugin System** | Built-in plugins for Crypto, Exchange Rates, GitHub, Proxy Latency, Weather, Stocks, Public IP, Universal JSON API, and more — no programming required. |
+| 🔧 **Hardware Sensors** | Inspect and search all raw system hardware sensors in the Hardware Info tree view. |
 
-
-
-> 💡 LiteMonitor 持续完善中，如需更多监控项或功能支持，欢迎在 [GitHub Issues](https://github.com/Diorser/LiteMonitor/issues) 中反馈建议！
+> 💡 LiteMonitor is actively evolving. Have a feature request or found a bug? Open an issue on [GitHub Issues](https://github.com/Diorser/LiteMonitor/issues)!
 
 ---
 
-###  🟢 网络测速功能 
-![LiteMonitor 网速测试](./resources/screenshots/overview4.png)  👉 ![LiteMonitor 菜单](./resources/screenshots/overview5.jpg)
+### 🟢 Network Speed Test
+![LiteMonitor Network Speed Test](./resources/screenshots/overview4.png) 👉 ![LiteMonitor Context Menu](./resources/screenshots/overview5.jpg)
 
+### 🟢 Monitor History
+![LiteMonitor Monitor History](./resources/screenshots/overview9.png)
 
-###  🟢 监控历史
-![LiteMonitor 监控历史](./resources/screenshots/overview9.png)
+### 🟢 Traffic History & Theme Editor
+![LiteMonitor Traffic History](./resources/screenshots/overview7.png)
 
-###  🟢 历史流量统计
-![LiteMonitor 主题编辑器](./resources/screenshots/overview7.png)
+### 🟢 Web Display
+![LiteMonitor Web Display](./resources/screenshots/web.png)
 
-###  🟢 网页版监控
-![LiteMonitor 网页版监控](./resources/screenshots/web.png)
- 
 ---
 
-# 产品功能
+# Product Features
 
-| 功能 | 说明 |
+| Feature | Description |
 |---|---|
-| 🎨 自定义主题 | 通过 JSON 定义颜色、字体、间距、圆角等，主题可扩展与复用。主题系统 v2 更易维护。 |
-| 🟥🟨🟩 **三色报警** | 监控项根据阈值自动切换进度条/数值颜色，支持自定义颜色与网络/磁盘独立阈值。 |
-| 🌍 多语言界面 | 内置多语言，所有菜单/短标签/监控项即时国际化。 |
-| 📊 监控项显示管理 | 按需显示或隐藏 CPU、GPU、VRAM、内存、磁盘、网络等模块。 |
-| 🧮 **横屏模式** | 全新横条布局，支持每列独立宽度、单位智能格式化、两行显示、自动计算面板宽度。 |
-| 📏 面板宽度调整 | 即时调整面板宽度，布局自动重排。 |
-| 🔠 **UI 缩放** | 自适应 DPI + 用户自定义缩放，界面与字体完美比例缩放。 |
-| 🎞️ **动画平滑** | 数值更新支持平滑动画，降低突变带来的跳动感，可自行调节速度。 |
-| 🪟 窗口与界面 | 圆角显示、透明度调节、阴影、高质量字体渲染，视觉干净优雅。 |
-| 🧭 靠边自动隐藏 | 靠屏幕边缘自动收起，靠近边缘自动弹出，支持多屏幕正确判断。 |
-| 🧲 **限制拖出屏幕** | 选项开启后，窗口不可拖出屏幕可视区域。 |
-| 👆 鼠标穿透模式 | 启用后，窗口不拦截鼠标事件，可直接操作背后应用。 |
-| 🎨 UI 与主题即时切换 | 切换主题/语言后界面即时刷新，无需重启。 |
-| 🔍 数值智能格式化 | 自动格式化单位与小数位，横屏模式支持智能“/s”去除、>=100 自动取整等。 |
-| 🔄 自动更新检测 | 启动时静默检查新版本，手动检查时展示弹窗。支持国内与 GitHub 双源。 |
-| 🚀 开机自启 | 通过计划任务方式实现管理员级别自启动。 |
-| 📂 配置文件存储 | 所有设置实时写入 `settings.json`，支持迁移与备份。 |
+| 🎨 **Custom Themes** | Define colors, fonts, spacing, and corner radius via JSON or the built-in Theme Editor (Theme System v2). |
+| 🟥🟨🟩 **Three-Level Color Alerts** | Bars and values change color automatically based on thresholds, with independent rules for CPU/GPU/RAM vs. network/disk/traffic. |
+| 🌍 **Multilingual UI** | Built-in multilingual support (including `en-US`, `pt-BR`, `zh-CN`, `zh-TW`, `ja`, `ko`, `fr`, `de`, `es`, `ru`); menus, labels, and UI refresh instantly. |
+| 📊 **Monitor Item Manager** | Show/hide, reorder, rename, or customize units independently for Main Panel and Taskbar/Horizontal modes. |
+| 🧮 **Horizontal Bar Mode** | Compact horizontal layout with dynamic column widths, smart unit formatting, single-line or two-line display, and auto panel sizing. |
+| 📏 **Adjustable Panel Width** | Resize the panel width on the fly; layout reflows automatically. |
+| 🔠 **UI Scaling (DPI + UIScale)** | Adaptive high-DPI plus user-defined scaling keeps layout and typography crisp at any scale. |
+| 🎞️ **Smooth Animations** | Interpolates numeric transitions to reduce visual jitter, with configurable animation speed. |
+| 🪟 **Window & Visual Controls** | Rounded corners, adjustable opacity, always-on-top, and crisp text rendering. |
+| 🧭 **Auto-Hide at Screen Edge** | Automatically docks and hides along screen edges and expands on hover across multi-monitor setups. |
+| 🧲 **Snap to Screen** | Prevents dragging the window outside the visible working area. |
+| 👆 **Click-Through Mode** | Lets mouse clicks pass directly through the overlay to windows underneath. |
+| 🎨 **Instant Theme & Language Switching** | Switch themes or languages without restarting the application. |
+| 🔍 **Smart Value Formatting** | Automatic unit conversion and adaptive decimals; horizontal/taskbar mode omits `/s` and rounds values ≥ 100 cleanly. |
+| 🔄 **Auto Update Check** | Silent background check at startup with manual check dialog and multi-mirror download acceleration. |
+| 🚀 **Launch at Startup** | Uses Windows Task Scheduler for reliable elevated startup without UAC prompts. |
+| 📂 **Portable JSON Config** | All preferences are stored in `settings.json` for easy backup and migration. |
 
 ---
 
-## 📦 安装与使用
+## 📦 Installation & Usage
 
-1. 前往 [Releases 页面](https://github.com/Diorser/LiteMonitor/releases) 下载最新版压缩包  
-2. 解压后运行 `LiteMonitor.exe`  
-3. 程序会自动根据系统语言加载对应语言文件
+1. Download the latest archive from [GitHub Releases](https://github.com/Diorser/LiteMonitor/releases/latest)
+2. Extract the folder and run `LiteMonitor.exe`
+3. LiteMonitor automatically detects your system UI language (`en-US`, `pt-BR`, `zh-CN`, etc.) on first launch
 
 ---
 
-## 🎨 主题系统
+## 🌐 Multilingual Support
 
-主题文件位于 `/themes/` 目录。
+Language files live in `/resources/lang/`:
 
-示例：
+| Language | Code / File |
+|---|---|
+| English (United States) | `en.json` |
+| Português (Brasil) | `pt-br.json` |
+| Chinese (Simplified) | `zh.json` |
+| Chinese (Traditional) | `zh-tw.json` |
+| Japanese | `ja.json` |
+| Korean | `ko.json` |
+| French | `fr.json` |
+| German | `de.json` |
+| Spanish | `es.json` |
+| Russian | `ru.json` |
+
+---
+
+## 🎨 Theme System
+
+Theme files are stored under `/resources/themes/` as JSON files.
+
+Example:
 ```json
 {
   "name": "DarkFlat_Classic",
@@ -101,82 +117,93 @@ A lightweight and customizable desktop hardware monitoring tool — real-time mo
 }
 ```
 
-> ✨ 主题系统 v2 新特点：  
-> - 布局字段更精简、统一  
-> - 字体与布局分别独立缩放  
-> - 所有布局由 Theme.Scale 自动处理  
-> - 更容易构建自己的主题模板  
+> ✨ **Theme System v2 Highlights:**
+> - Cleaner, unified layout schema
+> - Independent scaling for layout geometry vs. typography
+> - Automatic `Theme.Scale` handling across DPI levels
+> - Built-in live Theme Editor with instant preview
 
 ---
 
-## ⚙️ 设置文件（settings.json）
+## ⚙️ Configuration File (`settings.json`)
 
-| 字段 | 说明 |
+| Field | Description |
 |------|------|
-| `Skin` | 当前主题名称 |
-| `PanelWidth` | 面板宽度（支持横竖屏两种模式） |
-| `UIScale` | 用户界面缩放倍率 |
-| `Opacity` | 透明度（0.1 ~ 1.0） |
-| `Language` | 当前语言（自动检测或手动切换） |
-| `TopMost` | 是否置顶窗口 |
-| `AutoStart` | 是否开机启动 |
-| `AutoHide` | 是否启用靠边自动隐藏 |
-| `ClampToScreen` | 拖动后限制窗口在屏幕内 |
-| `ClickThrough` | 是否启用鼠标穿透 |
-| `RefreshMs` | 刷新间隔（支持完整预设） |
-| `AnimationSpeed` | 数值平滑动画速度 |
-| `HorizontalMode` | 横屏/竖屏显示模式 |
-| `PreferredNetwork` | 手动选择网卡（空=自动） |
-| `PreferredDisk` | 手动选择磁盘（空=自动） |
-| `Enabled` | 各监控项开关（CPU/GPU/MEM/NET/DISK） |
+| `Skin` | Active theme name |
+| `PanelWidth` | Panel width (applies across modes) |
+| `UIScale` | User interface scale multiplier |
+| `Opacity` | Window opacity (`0.1` ~ `1.0`) |
+| `Language` | Active language code (`en`, `pt-br`, `zh`, etc.; empty = auto-detect) |
+| `TopMost` | Keep window always on top |
+| `AutoStart` | Launch automatically at Windows startup |
+| `AutoHide` | Auto-hide when docked to screen edges |
+| `ClampToScreen` | Keep window inside screen bounds when dragging |
+| `ClickThrough` | Pass mouse input through the overlay |
+| `RefreshMs` | Polling/refresh interval in milliseconds |
+| `AnimationSpeed` | Smooth value animation factor |
+| `HorizontalMode` | Horizontal bar mode vs. vertical panel mode |
+| `PreferredNetwork` | Preferred network adapter (empty = auto) |
+| `PreferredDisk` | Preferred storage drive (empty = auto) |
+| `MonitorItems` | Per-metric visibility, sorting, custom labels, and custom units |
 
 ---
 
-## 🧩 架构概览
+## 📚 Documentation
 
-| 文件 | 功能 |
+- [Plugin Development Guide (en-US)](./docs/en-US/PLUGIN_DEV_GUIDE.md)
+- [Settings Module Developer Guide (en-US)](./docs/en-US/SETTINGS_DEV_GUIDE.md)
+- [Hardware Services Architecture (en-US)](./docs/en-US/HARDWARE_ARCHITECTURE.md)
+- [Release Notes v1.3.7 (en-US)](./docs/en-US/CHANGELOG-1.3.7.md)
+
+---
+
+## 🧩 Architecture Overview
+
+| File | Responsibility |
 |------|------|
-| `MainForm_Transparent.cs` | 主窗体、拖拽、菜单托盘、自动隐藏、透明度、位置保存 |
-| `UIController.cs` | 主题加载、DPI/UIScale 缩放、布局重构、渲染入口、定时刷新 |
-| `UIRenderer.cs` | 竖屏渲染器（组块、进度条、标题渲染） |
-| `HorizontalRenderer.cs` | 横屏渲染器（两行布局、智能标签与数值） |
-| `UILayout.cs` | 竖屏动态布局计算 |
-| `HorizontalLayout.cs` | 横屏列宽计算、面板总宽度计算 |
-| `ThemeManager.cs` | 主题加载、颜色解析、字体构建 |
-| `LanguageManager.cs` | 多语言加载、扁平化 Key 访问 |
-| `HardwareMonitor.cs` | 采集 CPU/GPU/MEM/NET/DISK 信息；自动/手动设备选择 |
-| `AutoStart.cs` | 管理计划任务，实现开机自启 |
-| `UpdateChecker.cs` | GitHub + 国内双源版本检测 |
-| `AboutForm.cs` | 关于窗口 |
+| `MainForm_Transparent.cs` | Main overlay window, dragging, tray menu integration, auto-hide, opacity, and position persistence |
+| `UIController.cs` | Theme loading, DPI/UIScale scaling, layout rebuilds, rendering coordination, and polling loop |
+| `UIRenderer.cs` | Vertical panel renderer (group cards, progress bars, headers) |
+| `HorizontalRenderer.cs` | Horizontal bar renderer (two-line/single-line layout, compact labels & values) |
+| `UILayout.cs` | Dynamic vertical panel layout calculator |
+| `HorizontalLayout.cs` | Column width and total bar width calculator |
+| `ThemeManager.cs` | Theme loader, color parser, and font builder |
+| `LanguageManager.cs` | Multilingual loader, culture resolution, and flattened key lookup |
+| `HardwareMonitor.cs` | Collects CPU/GPU/RAM/Disk/Network/Battery/FPS metrics with smart device auto-selection |
+| `AutoStart.cs` | Manages Windows Task Scheduler startup task |
+| `UpdateChecker.cs` | Multi-mirror release checking and updater pre-staging |
+| `AboutForm.cs` | About dialog |
 
 ---
 
-## 🛠️ 编译说明
+## 🛠️ Build Instructions
 
-### 环境要求
-- Windows 10 / 11  
-- .NET 8 SDK  
-- Visual Studio 2022 或 Rider
+### Requirements
+- Windows 10 / 11
+- .NET 8 SDK
+- Visual Studio 2022 or JetBrains Rider
 
-### 编译命令
+### Build Command
 ```bash
 git clone https://github.com/Diorser/LiteMonitor.git
 cd LiteMonitor
 dotnet build -c Release
 ```
 
-输出文件：
-```
-/bin/Release/net8.0-windows/LiteMonitor.exe
+Output executable:
+```text
+bin/Release/net8.0-windows/LiteMonitor.exe
 ```
 
 ---
 
-## 📄 开源协议
-本项目基于 **MIT License** 开源，可自由使用、修改与分发。
+## 📄 License
+Released under the **MIT License** — free to use, modify, and distribute.
 
 ---
 
-## 📬 联系方式
-**作者**：Diorser  
-**项目主页**：[https://github.com/Diorser/LiteMonitor](https://github.com/Diorser/LiteMonitor)
+## 📬 Contact
+**Author:** Diorser  
+**Repository:** [https://github.com/Diorser/LiteMonitor](https://github.com/Diorser/LiteMonitor)
+
+<!-- SEO Keywords: Windows hardware monitor, system monitor, desktop performance widget, traffic monitor alternative, CPU GPU temperature monitor, open-source hardware monitor, lightweight system widget, memory and network usage tracker -->
